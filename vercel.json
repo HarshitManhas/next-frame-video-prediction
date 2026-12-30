@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p public && cp Frame_explorer.html public/index.html && cp results/metrics.csv public/metrics.csv",
+  "outputDirectory": "public"
+}
