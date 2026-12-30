@@ -1,0 +1,11 @@
+{
+  "selected": "LSTM",
+  "seed": 42,
+  "epochs": 10,
+  "torch": "2.16.0+cpu",
+  "device": "cpu",
+  "past": 5,
+  "future": 5,
+  "height": 48,
+  "width": 64
+}

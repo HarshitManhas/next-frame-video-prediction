@@ -1,0 +1,5 @@
+numpy>=1.24
+torch>=2.2
+opencv-python-headless>=4.9
+pandas>=2
+matplotlib>=3.7
