@@ -1,12 +1,12 @@
 # Next-frame video prediction
 
-[Executed Colab notebook](Project_5_Next_Frame.ipynb) · [Interactive viewer](Frame_explorer.html) · [Test metrics](results/metrics.csv) · [Predict on your video](#predict-on-your-video)
+[Open the live dashboard](https://kth-next-frame-lab.vercel.app/) · [Run in Colab](https://colab.research.google.com/github/HarshitManhas/next-frame-video-prediction/blob/main/Project_5_Next_Frame.ipynb) · [Executed notebook](Project_5_Next_Frame.ipynb) · [Offline viewer](Frame_explorer.html) · [Download test metrics](https://kth-next-frame-lab.vercel.app/metrics.csv) · [Predict on your video](#predict-on-your-video)
 
 How quickly does a video forecast go wrong when the model has to use its own predictions? Five observed frames from the KTH Actions dataset give the model 160 milliseconds of motion. It predicts one new frame every 40 milliseconds until it reaches 200 milliseconds into the future.
 
 ## Try the experiment
 
-1. Download [Frame_explorer.html](Frame_explorer.html) and open it in a browser. Pick a running clip and set the predictor to **Repeat**.
+1. [Open the dashboard](https://kth-next-frame-lab.vercel.app/) or download [Frame_explorer.html](Frame_explorer.html) for offline use. Pick a running clip and set the predictor to **Repeat**.
 2. Switch from **+40 ms** to **+200 ms**. The person moves away from the frozen prediction. Bright areas in the error map show where pixel intensities disagree most.
 3. Compare **Flow** and **LSTM** on the same frames. Press **Play** for slowed playback. Try a hand gesture to see a different scale of motion.
 
